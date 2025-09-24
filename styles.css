@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer utilities {
+  .no-scrollbar-x::-webkit-scrollbar {
+    height: 0; /* Hide horizontal scrollbar for WebKit browsers */
+  }
+
+  .no-scrollbar-x {
+    -ms-overflow-style: none; /* Hide scrollbar for IE and Edge */
+    scrollbar-width: none; /* Hide scrollbar for Firefox */
+  }
+}
